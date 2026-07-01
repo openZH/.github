@@ -28,6 +28,6 @@ This GitHub organization contains **open-source tooling, documentation, and refe
 
 ## Our GitHub Organizations
 
-- **[Statistical Office Canton of Zurich](https://github.com/statistikZH)** 
+- **[Office for Statistics and Data of the Canton of Zurich](https://github.com/statistikZH)** 
 - **[Specialist Unit for Open Government Data Canton of Zurich](https://github.com/openZH/)** (_this organization_)
 - **[AI + Machine Learning Canton of Zurich](https://github.com/machinelearningZH)**
