@@ -4,7 +4,7 @@ This GitHub organization contains **open-source tooling, documentation, and refe
 
 ## Quick links
 
-- [Specialist unit (FK OGD)](https://www.zh.ch/de/direktion-der-justiz-und-des-innern/statistisches-amt/open-government-data.html)
+- [Specialist unit (FK OGD)](https://www.zh.ch/de/direktion-der-justiz-und-des-innern/amt-fuer-statistik-und-daten.html)
 - [Open data overview (Canton of Zurich)](https://www.zh.ch/de/politik-staat/opendata.html)
 - [Publishing support & guidelines](https://www.zh.ch/de/politik-staat/opendata/leitlinien.html)
 - [Data catalogue](https://www.zh.ch/de/politik-staat/statistik-daten/datenkatalog.html)
@@ -28,6 +28,6 @@ This GitHub organization contains **open-source tooling, documentation, and refe
 
 ## Our GitHub Organizations
 
-- **[Statistical Office Canton of Zurich](https://github.com/statistikZH)** 
+- **[Office for Statistics and Data of the Canton of Zurich](https://github.com/statistikZH)** 
 - **[Specialist Unit for Open Government Data Canton of Zurich](https://github.com/openZH/)** (_this organization_)
 - **[AI + Machine Learning Canton of Zurich](https://github.com/machinelearningZH)**
